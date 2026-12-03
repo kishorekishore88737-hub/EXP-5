@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |kishore M | **Reg. No.:** |26018369 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |3/12/2026 | **Batch / Section:** |19EE305-260DJ121 |
 
 ---
 
@@ -86,27 +86,27 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 | S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |2 |1.33 |
+| 2 |4 |2.67 |
+| 3 |6 |4.00 |
+| 4 |8 |5.33 |
+| 5 |10 |5.60 |
+| 6 |12 |5.60 |
+| 7 |14 |5.60 |
+| 8 |16 |5.60 |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### B. Load regulation (Vin = 17V, constant; VNL = 5.6 V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |10 |1.55 |
+| 2 |25 |3.40 |
+| 3 |50 |5.60 |
+| 4 |100 |5.60 |
+| 5 |150 |5.60 |
+| 6 |200 |5.60 |
+| 7 |250 |5.60 |
+| 8 |300 |5.60 |
 
 ## FORMULAE
 
